@@ -9,7 +9,7 @@
 Atacağın eşyanın fotoğrafını çek. Yapay zekâ onu tanısın, karbon bedelini göstersin,<br />
 ona yeni bir hayat vermen için fikir üretsin. Her iyi seçim, kendi 3D adanı büyütsün.
 
-[▶ Tanıtım videosu](video/out/ecoisland-promo.mp4) · [Nasıl çalışır](#nasıl-çalışır) · [Ödül nasıl hesaplanır](#ödül-nasıl-hesaplanır) · [Çalıştır](#çalıştırma)
+[▶ Tanıtım videosu](#tanıtım-videosu) · [Nasıl çalışır](#nasıl-çalışır) · [Ödül nasıl hesaplanır](#ödül-nasıl-hesaplanır) · [Çalıştır](#çalıştırma)
 
 <sub>EkoZeka 2026 hackathon projesi · Expo · Gemini · three.js · DEFRA 2025</sub>
 
@@ -18,6 +18,12 @@ ona yeni bir hayat vermen için fikir üretsin. Her iyi seçim, kendi 3D adanı 
 <br />
 
 ![Eco Island: Atmadan önce bir bak. Ortada 3D adanın göründüğü telefon, yanlarda gece lambası fikri ve etki panosu](docs/marketing/hero.png)
+
+## Tanıtım videosu
+
+<a href="https://github.com/ugurturkcan/EcoIsland/raw/main/video/out/ecoisland-promo.mp4"><img src="docs/marketing/tanitim.gif" width="100%" alt="28 saniyelik tanıtım: ada, kamera, nesne kartı, yeni hayat fikri ve etki panosu ekranları" /></a>
+
+<sub>Önizleme sessiz bir GIF. Yüksek çözünürlüklü videoyu (1080p, MP4) indirmek için görsele tıkla.</sub>
 
 ## Sorun
 
