@@ -5,7 +5,8 @@
   "scripts": {
     "studio": "remotion studio",
     "render": "remotion render src/index.ts EcoPromo out/ecoisland-promo.mp4 --codec=h264 --crf=20",
-    "still": "remotion still src/index.ts EcoPromo out/poster.png --frame=90"
+    "still": "remotion still src/index.ts EcoPromo out/poster.png --frame=90",
+    "posters": "remotion still src/index.ts HeroPoster ../docs/marketing/hero.png && remotion still src/index.ts PosterGor ../docs/marketing/gor.png && remotion still src/index.ts PosterDonustur ../docs/marketing/donustur.png && remotion still src/index.ts PosterBuyut ../docs/marketing/buyut.png && remotion still src/index.ts LevelsPoster ../docs/marketing/seviyeler.png"
   },
   "dependencies": {
     "@remotion/cli": "^4.0.541",
